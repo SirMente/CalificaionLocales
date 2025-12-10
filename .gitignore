@@ -1,0 +1,17 @@
+# Build y dist
+build/
+dist/
+
+# Binarios grandes
+*.war
+*.zip
+*.exe
+*.jar
+*.tar
+*.7z
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+build/
